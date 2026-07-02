@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedTrack AI | מערכת לניהול תרופות</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="ניווט ראשי">
+      <a class="logo" href="#home" aria-label="MedTrack AI דף הבית">
+        <span class="logo-icon">✚</span>
+        <span>MedTrack AI</span>
+      </a>
+
+      <button class="menu-toggle" aria-label="פתיחת תפריט" aria-expanded="false">☰</button>
+
+      <ul class="nav-links">
+        <li><a href="#problem">הבעיה</a></li>
+        <li><a href="#solution">הפתרון</a></li>
+        <li><a href="#dashboard">דשבורד</a></li>
+        <li><a href="#security">אבטחת מידע</a></li>
+        <li><a href="#contact">יצירת קשר</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-content">
+        <p class="eyebrow">פרויקט גמר י״ד | צד לקוח</p>
+        <h1>מערכת חכמה למניעת שכחת תרופות</h1>
+        <p class="hero-text">
+          MedTrack AI עוזרת למשתמשים לנהל תרופות, לקבל תזכורות מותאמות אישית,
+          ולזהות דפוסי סיכון לאי־התמדה בטיפול.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#dashboard">צפייה בדמו</a>
+          <a class="btn secondary" href="#problem">למה צריך את זה?</a>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="כרטיס דוגמה לתזכורת תרופה">
+        <div class="card-top">
+          <span>התראה קרובה</span>
+          <strong>20:00</strong>
+        </div>
+        <h2>Metformin</h2>
+        <p>טבליה אחת אחרי ארוחת ערב</p>
+        <div class="risk medium">סיכון בינוני לשכחה</div>
+        <button class="btn full">סימנתי שלקחתי</button>
+      </aside>
+    </section>
+
+    <section id="problem" class="section narrow">
+      <p class="eyebrow">הבעיה</p>
+      <h2>משתמשים רבים מתקשים להתמיד בנטילת תרופות בזמן</h2>
+      <p>
+        תזכורת רגילה לא תמיד מספיקה. משתמש יכול לשכוח בעיקר בשעות מסוימות,
+        בסופי שבוע, בתקופות עומס או כאשר יש לו מספר תרופות ביום. לכן נדרשת מערכת
+        שעוקבת אחר דפוסי שימוש ומתריעה בצורה חכמה יותר.
+      </p>
+    </section>
+
+    <section id="solution" class="section">
+      <p class="eyebrow">הפתרון המוצע</p>
+      <h2>מה המערכת כוללת?</h2>
+
+      <div class="features-grid">
+        <article class="feature-card">
+          <span class="feature-icon">💊</span>
+          <h3>ניהול תרופות</h3>
+          <p>הוספת תרופות, מינון, שעות נטילה והוראות מיוחדות.</p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-icon">🔔</span>
+          <h3>תזכורות חכמות</h3>
+          <p>התראות מותאמות לפי היסטוריית הנטילה של המשתמש.</p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-icon">📊</span>
+          <h3>חיזוי סיכון</h3>
+          <p>חישוב סיכון לשכחה לפי יום, שעה, איחורים ודילוגים קודמים.</p>
+        </article>
+
+        <article class="feature-card">
+          <span class="feature-icon">👨‍👩‍👧</span>
+          <h3>מלווה משפחתי</h3>
+          <p>אפשרות לשלוח התראה לאיש קשר אם תרופה לא נלקחה בזמן.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="dashboard" class="section dashboard-section">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">דמו צד לקוח</p>
+          <h2>דשבורד משתמש</h2>
+        </div>
+        <button id="addMockReminder" class="btn primary">הוסף תזכורת דמו</button>
+      </div>
+
+      <div class="dashboard-layout">
+        <div class="panel medication-panel">
+          <h3>תזכורות היום</h3>
+          <div id="remindersList" class="reminders-list"></div>
+        </div>
+
+        <div class="panel stats-panel">
+          <h3>מדדי התמדה</h3>
+          <div class="stat-item">
+            <span>נטילות בזמן</span>
+            <strong>82%</strong>
+          </div>
+          <div class="progress" aria-label="82 אחוז נטילות בזמן">
+            <span style="width: 82%"></span>
+          </div>
+
+          <div class="stat-item">
+            <span>דילוגים השבוע</span>
+            <strong>3</strong>
+          </div>
+          <div class="progress warning" aria-label="3 דילוגים השבוע">
+            <span style="width: 35%"></span>
+          </div>
+
+          <div class="risk-box">
+            <span>הערכת סיכון להערב</span>
+            <strong>בינוני</strong>
+            <p>המשתמש נוטה לאחר בנטילת תרופה בשעות הערב.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="security" class="section security-section">
+      <p class="eyebrow">אבטחת מידע</p>
+      <h2>שמירה על מידע רפואי רגיש</h2>
+      <div class="security-list">
+        <div>התחברות מאובטחת</div>
+        <div>הצפנת סיסמאות</div>
+        <div>הרשאות לפי תפקידים</div>
+        <div>הגנה על API</div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div>
+        <p class="eyebrow">הצטרפות</p>
+        <h2>רוצה לקבל תזכורת חכמה?</h2>
+        <p>טופס דמו להרשמה. בשלב הבא יחובר לשרת ולמסד נתונים.</p>
+      </div>
+
+      <form class="contact-form">
+        <label>
+          שם מלא
+          <input type="text" placeholder="לדוגמה: דני כהן" required />
+        </label>
+        <label>
+          אימייל
+          <input type="email" placeholder="name@example.com" required />
+        </label>
+        <label>
+          הערה
+          <textarea placeholder="כתוב כאן הודעה קצרה"></textarea>
+        </label>
+        <button class="btn primary" type="submit">שליחה</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 MedTrack AI — פרויקט גמר י״ד בהנדסת תוכנה</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
